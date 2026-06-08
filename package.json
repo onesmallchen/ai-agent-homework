@@ -1,0 +1,23 @@
+{
+  "name": "ai-agent-homework",
+  "version": "1.0.0",
+  "description": "AI Agent 開發實戰課程 - 課後作業（作業 1, 2, 4, 5）",
+  "type": "module",
+  "scripts": {
+    "hw1": "node src/hw1-chatbot.js",
+    "hw2": "node src/hw2-calculator.js",
+    "hw4": "node src/hw4-weather-time.js",
+    "hw5": "node src/hw5-similarity.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.4.3",
+    "dotenv": "^17.4.2",
+    "lowdb": "^7.0.1",
+    "openai": "^6.38.0",
+    "ora": "^9.4.0",
+    "zod": "^4.4.3"
+  }
+}
